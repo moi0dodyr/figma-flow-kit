@@ -1,0 +1,21 @@
+# Настройка проекта для скиллов Figma
+
+| | |
+| --- | --- |
+| **Product** | Приложение, которое помогает не забывать поливать домашние растения. Выдумано для пробы |
+| **Design file** | Untitled, `SF1uLdUyVqPEZaUQXiWcS5` |
+| **Library file** | Нет. Компоненты появятся в том же файле |
+| **Library reaches the design file by** | Публиковать нечего, дизайнер принимает компоненты на месте |
+| **Flow kit** | Page 3, раздел `52:17212` |
+| **Page naming** | Правила нет, всё на Page 3 |
+| **Screen sizes** | Десктоп 1440 × 900, рисуем первым. Мобильный 375 × 812 потом |
+| **Placeholder font** | Inter |
+| **Requirements** | `requirements-add-a-plant.md` |
+| **Decisions** | Раздел «Решения» в `principles.md` |
+| **Open questions and differences** | Там же, пометка «открыто» |
+| **Tasks** | Только файл хода работы |
+| **Figma map** | Таблица «Эталоны» в `principles.md` |
+| **Outside references** | Не заданы |
+| **Accepts** | Олег |
+| **Languages** | Ответы и документы на русском, тексты в Figma на английском |
+| **Project gotchas** | Пока нет |

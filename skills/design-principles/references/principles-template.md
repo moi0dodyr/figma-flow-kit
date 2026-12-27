@@ -21,6 +21,7 @@ Rules for new screens, in one place. **Read before any UI work.** Updated <date>
 ## 4. Messages, empty states, loading
 ## 5. Fields and buttons
 ## 6. Library and flow
+(the same two columns in sections 2–6)
 
 ## 7. Reference screens
 | Page type | Where to look |
@@ -34,5 +35,7 @@ Rules for new screens, in one place. **Read before any UI work.** Updated <date>
 Only if the project has no separate place for them: date, what, why, *open* if not settled.
 ```
 
-A line is one rule: the rule itself in one or two sentences, then a frame id or a link. Mark a guess with
-*check on the first screen*.
+A line is one rule: the rule itself in one or two sentences, then a frame id, a link to the decision, or both.
+
+Two marks, at the end of the line: *check on the first screen* for a guess, *open* for a rule that waits
+for the designer's answer. A finished file has neither for long.

@@ -74,7 +74,8 @@ columns now prevents overlapping boxes and arrows that cross later.
 
 **Chain pattern:** screen → white (part of the screen) → dark (action) → next screen, diamond, pink or
 card. Arrows go RIGHT → LEFT. A diamond's ✅ Yes goes right, its ❌ No goes from the BOTTOM to the LEFT of
-the target below.
+the target below. Two actions from one screen: each gets its own white box in the same column. An arrow
+bends halfway between its ends, so a skipped white box makes it bend along the edge of a neighbour.
 
 **Grid** (section coordinates, W × H is the screen size):
 - Title bar at (300, 300). Entry at (300, 760). Starting decisions in a row at y 1096, 400 apart

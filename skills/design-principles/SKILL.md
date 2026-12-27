@@ -8,42 +8,62 @@ description: Write and maintain docs/design/principles.md, the short list of a p
 One short file with the rules this product's screens follow. It exists so that the next screen starts
 from what was already decided, and the designer doesn't have to reject the same thing twice.
 
-**First:** read `docs/design/project-setup.md`. If it's missing, follow `../../references/project-setup.md`.
-It says where decisions live, who accepts and which language to write in.
+**First:** read `docs/design/project-setup.md`. This skill needs only a few of its rows: where decisions
+live, who accepts, the languages, the design and library files. If the file is missing, find or ask just
+those; the full setup (`../../references/project-setup.md`) can wait until there is a flow to build.
 
 ## What a good rule looks like
 
 - **It decides something.** "Clean and simple" decides nothing. "One main button per screen" does.
-- **It can be checked** on a picture of a screen, without asking its author.
+- **It can be checked** without asking its author: on a picture of a screen or by clicking through it.
 - **It has an example or a source:** a reference frame, a decision, the client's words. Without one it's an opinion.
 - **It will be needed again**, on another flow.
 
-Not in the file: token values (they live in the library), one flow's requirements, generic advice that
-is true for every product, and rules carried over from another project. A rule from elsewhere is a
-suggestion for the designer, never a default: otherwise all products end up looking the same.
+Not in the file: colour codes and full token tables (they live in the library), one flow's requirements,
+process steps that `figma-flow-design` already has, generic advice that is true for every product, and
+rules carried over from another project. A rule from elsewhere is a
+suggestion for the designer, never a default: otherwise all products end up looking the same. A size
+belongs here only when someone drawing a screen would otherwise pick a different one (page padding, window
+width).
 
-**Length: two pages at most.** A file nobody reads to the end doesn't work. Over the limit, tidy up.
+**Length: 40 rules at most, one line each**, plus reference screens and up to ten rejected ideas. A file
+nobody reads to the end doesn't work. Over the limit, cut in this order: rules needed on one page type
+only, rules a library component already enforces by itself, rules nobody has ever broken.
 
 ## Which mode
 
 | Situation | Mode |
 |---|---|
-| No file, screens or decisions exist | 1. Collect |
-| No file, no screens | 2. From zero |
+| No file yet, but there are finished screens | 1. Collect |
+| No file and no screens (written decisions, if any, are a source) | 2. From zero |
 | The designer decided or rejected something | 3. Add a rule |
-| They ask, or the file is over two pages or contradicts itself | 4. Tidy up |
+| They ask, or the file is over the limit or contradicts itself | 4. Tidy up |
 
 ## 1. Collect
 
-1. Read the decisions, client feedback and earlier briefs. Note every rule with its source, and everything
-   the designer **rejected**: that is worth more than what was accepted silently.
-2. Look at 5–8 finished screens of different types (a page, a form, a window, a list, an empty state, an
-   error). Look at pictures, then measure: page padding, heading sizes, button place and size, window
-   width, spacing. Ask the designer which screens they consider good if it isn't obvious.
-3. A value seen once is a fact about one screen. Seen on three screens or written in a decision, it's a rule.
-4. List the contradictions: screens that differ from each other or from a decision. **Ask only about
-   these**, in one message: what differs, where, which one you'd keep and why.
-5. Write the file from `references/principles-template.md`. Pick one reference screen per page type.
+1. **Read the sources, newest first.** On a big project don't read everything: start from the index of
+   decisions, open those about how things look, read or behave, and check each one's status and later
+   additions. Then client feedback. Search the briefs for the designer's corrections ("no", "not like
+   this", "redo", "rejected"). Note every candidate with its source.
+2. **Rejected ideas** are worth more than what was accepted silently. Keep those someone could suggest
+   again, with the reason. Skip unpicked variants with no reason, and things that were simply replaced later.
+3. **Look at 5–8 finished screens** of different types (a page, a form, a window, a list, an empty state,
+   an error), found through the Figma map in the setup. Look at pictures, then measure what repeats.
+   If Figma isn't available, say so at the top of the file: *not checked on screens*.
+4. **Select.** A value on one screen is a fact about that screen. Seen on three screens or written in a
+   decision, it's only a candidate, and must still pass the four tests above. Most decisions are about one
+   flow and don't pass. Then go through `references/topics.md`: is a topic these screens meet missing?
+5. **Find the contradictions:** decision against decision, decision against screens, screens against each
+   other. A newer decision replaces an older one: that's settled, don't ask. What is left goes into one
+   message: what differs, where, which one you'd keep and why. Ask in the same message which screens the
+   designer considers good, if it isn't obvious.
+6. **Write the file** from `references/principles-template.md`, with one reference screen per page type.
+   Don't wait for the answers: write the version you recommend and mark the line *open*.
+7. **Finish.** Show the file with the questions, put the answers in and remove the marks. Then make sure
+   it gets read: a line in the project's `CLAUDE.md`, "before any UI work read `docs/design/principles.md`".
+   Ask before adding it.
+
+If a file already exists, don't collect again from scratch: use mode 4 and compare it with newer decisions.
 
 ## 2. From zero
 
@@ -55,6 +75,8 @@ suggestion for the designer, never a default: otherwise all products end up look
    most four such choices; for the rest suggest and let the designer correct.
 5. After the first accepted flow come back: replace the examples with real frames, drop the marks that
    held, change the rules that didn't.
+
+Show the result and finish as in mode 1, step 7.
 
 ## 3. Add a rule
 
