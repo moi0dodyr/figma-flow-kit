@@ -1,0 +1,7 @@
+{
+  "name": "figma-flow-kit",
+  "owner": { "name": "Oleg S" },
+  "plugins": [
+    { "name": "figma-flow-kit", "source": "./", "description": "Design product flows in Figma step by step." }
+  ]
+}
