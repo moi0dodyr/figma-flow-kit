@@ -1,6 +1,6 @@
 {
   "name": "figma-flow-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Design product flows in Figma step by step: design principles, a scaffold of placeholder screens, then real screens from the component library, with the designer's approval at four points.",
   "author": { "name": "Oleg S" }
 }

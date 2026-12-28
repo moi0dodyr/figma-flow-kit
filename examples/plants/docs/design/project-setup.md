@@ -14,7 +14,7 @@
 | **Decisions** | Раздел «Решения» в `principles.md` |
 | **Open questions and differences** | Там же, пометка «открыто» |
 | **Tasks** | Только файл хода работы |
-| **Figma map** | Таблица «Эталоны» в `principles.md` |
+| **Figma map** | Таблица «Reference screens» в `principles.md` |
 | **Outside references** | Не заданы |
 | **Accepts** | Олег |
 | **Languages** | Ответы и документы на русском, тексты в Figma на английском |

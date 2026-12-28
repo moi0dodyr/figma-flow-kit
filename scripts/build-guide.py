@@ -17,7 +17,7 @@ td,th{border:1px solid #e3e6ea;padding:8px 12px;text-align:left;vertical-align:t
 pre{background:#f6f7f9;padding:14px;border-radius:8px;overflow-x:auto;font-size:14px}
 code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#f6f7f9;border-radius:4px;
 padding:1px 4px;overflow-wrap:anywhere}pre code{padding:0;overflow-wrap:normal}
-blockquote{margin:16px 0;padding:10px 16px;background:#eef6f1;border-left:3px solid #1e6b45;border-radius:4px}
+pre code.language-bash{white-space:pre-wrap}blockquote{margin:16px 0;padding:10px 16px;background:#eef6f1;border-left:3px solid #1e6b45;border-radius:4px}
 blockquote p{margin:0}a{color:#1a6b45}"""
 
 

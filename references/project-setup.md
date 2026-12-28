@@ -33,8 +33,8 @@ Don't push the project towards tools it doesn't have. Every row has a working fa
 Flow boxes and arrows can't be created by a plugin in a Design file, only copied from a section that is
 already there. So each design file needs one *Flow kit* section:
 
-1. The designer opens the kit file and copies the whole section *Flow kit*. Its address is in the
-   `README.md` of this skill set.
+1. The designer imports `Flow kit.fig` from this skill set into Figma (the step is in `README.md`), opens it
+   and copies the whole section *Flow kit*.
 2. Pastes it into the project's design file, on a service page (an archive or a page of its own).
 3. You find it there (`page.children`, type `SECTION`, name `Flow kit`) and write its id into the setup.
 
@@ -67,7 +67,7 @@ Show it to the designer in one message and go on unless they correct something.
 | **Figma map** | file that lists where things are |
 | **Outside references** | products to look at first |
 | **Accepts** | who |
-| **Languages** | replies · documents · texts in Figma |
+| **Languages** | replies · documents · texts in Figma. Design terms stay as designers say them (wireframe, layout, empty state), whatever the language |
 | **Project gotchas** | file with what is special about this library · or: none yet |
 ```
 

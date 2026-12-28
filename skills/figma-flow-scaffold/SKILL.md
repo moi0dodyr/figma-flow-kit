@@ -1,13 +1,14 @@
 ---
 name: figma-flow-scaffold
-description: Lay out a user flow in a Figma Design file as a section of empty placeholder screens, each with a checklist of what it must show, connected by flow boxes, decisions and arrows. Built from the project's requirements (an epic, a brief, a document or the designer's answers). Use whenever the designer asks to structure, scaffold, map out or "create the file structure" for a flow or epic in Figma, "сделай каркас", "разложи флоу", shares requirements plus a Figma page and wants empty frames to design into later, or asks to update an existing flow section (add a branch, move items, rename boxes), even if they don't say "skill" or "scaffold".
+description: Lay out a user flow in a Figma Design file as a section of empty placeholder screens, each with a checklist of what it must show, connected by flow boxes, decisions and arrows. Built from the project's requirements (an epic, a brief, a document or the designer's answers). Use whenever the designer asks to structure, scaffold, map out or "create the file structure" for a flow or epic in Figma, asks for a wireframe or wireflow of a flow, "сделай wireframe", "собери вайрфрейм", "сделай каркас", "разложи флоу", shares requirements plus a Figma page and wants empty frames to design into later, or asks to update an existing flow section (add a branch, move items, rename boxes), even if they don't say "skill" or "scaffold".
 ---
 
 # Figma flow scaffold
 
 The designer plans a flow before designing it and wants the whole picture on one Figma page: which
 screens exist, which states, where each action leads. Each screen is an empty, correctly named frame to
-design into later. This skill turns requirements into that layout, always in the same visual language, so
+design into later. Designers call the result a wireframe: use that word with them, not a translation. This
+skill turns requirements into that layout, always in the same visual language, so
 every flow in the file reads the same.
 
 `references/example-spec.js` holds a full spec of an invented flow: layout, naming, wording and how much

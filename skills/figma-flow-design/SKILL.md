@@ -1,6 +1,6 @@
 ---
 name: figma-flow-design
-description: Design the real UI of a flow in Figma once its scaffold (grey placeholder screens) exists. Works in stages with the designer's approval - study references and principles, pick a layout, update the component library, draw base screens, draw all states, check the flow. Use whenever the designer asks to design, draw or start the UI of a flow or epic, replace placeholders with real screens, "начать дизайн", "нарисовать экраны", "сделать UI" for a scaffolded flow, continue the next stage of such a task, or check a finished flow for tokens, arrows and dead ends, even if they don't say "skill". For the scaffold itself use figma-flow-scaffold.
+description: Design the real UI of a flow in Figma once its scaffold (grey placeholder screens) exists. Works in stages with the designer's approval - study references and principles, pick a layout, update the component library, draw key screens, draw all states, check the flow. Use whenever the designer asks to design, draw or start the UI of a flow or epic, replace placeholders with real screens, "начать дизайн", "нарисовать экраны", "сделать UI" for a scaffolded flow, continue the next stage of such a task, or check a finished flow for tokens, arrows and dead ends, even if they don't say "skill". For the scaffold itself use figma-flow-scaffold.
 ---
 
 # Figma flow design
@@ -13,12 +13,14 @@ components and the screens are redone. So **the designer picks the layout before
 
 | Stage | Result | Stop |
 |---|---|---|
-| 1. Study | References, checklists, what the library has | — |
+| 1. Research | References, checklists, what the library has | — |
 | 2. Layout | Draft of the main screen plus the component list | **The designer picks** |
 | 3. Library | New and extended components, documented | **The designer publishes and accepts** |
-| 4. Base screens | 1–3 main screens in place of placeholders | **The designer accepts** |
+| 4. Key screens | 1–3 main screens in place of placeholders | **The designer accepts** |
 | 5. All states | Every remaining placeholder | — |
-| 6. Check and docs | Clean check, documents updated | **The designer accepts** |
+| 6. QA and docs | Clean check, documents updated | **The designer accepts** |
+
+Use these stage names with the designer in any language, don't translate them.
 
 Only these four stops. Between them keep going: extra reviews cost the designer time and find little.
 
@@ -30,14 +32,14 @@ Only these four stops. Between them keep going: extra reviews cost the designer 
   without rules every screen is a guess.
 - **Gotchas:** read `references/gotchas.md` and the project gotchas from the setup before the first script
   that changes Figma.
-- **Connection:** the figma-console Desktop Bridge. Run `figma_list_open_files`. If a file is missing, ask
+- **Connection:** the figma-console Desktop Bridge, not the official Figma connector. Run `figma_list_open_files`. If a file is missing, ask
   the designer to run the plugin in it, and meanwhile do what doesn't need Figma. Pass `fileKey` on every
   `figma_execute`.
 - **Memory between sessions:** the brief or the progress file from the setup holds node ids, answers and
   what's next. When continuing, read it and do only the next stage.
 - **No scaffold yet?** Offer `figma-flow-scaffold` first. Its checklists are the requirements here.
 
-## 1. Study
+## 1. Research
 
 Read only. Gather, and write short results into the progress file:
 
@@ -109,7 +111,7 @@ published update has really arrived: import a new set by key, or look for the ne
 
 If a missing component turns up in stages 4–5, come back here instead of drawing a lookalike.
 
-## 4. Base screens — the designer accepts
+## 4. Key screens — the designer accepts
 
 Draw the 1–3 screens the others will be copied from (usually *Default*, the empty state, the main window).
 
@@ -121,7 +123,7 @@ Draw the 1–3 screens the others will be copied from (usually *Default*, the em
 
 ## 5. All states
 
-- Copy a base screen and change only what differs. States are properties of nested instances, not redrawn
+- Copy a key screen and change only what differs. States are properties of nested instances, not redrawn
   layers.
 - Tick off the checklist of every placeholder. An item that can't be seen in a picture (a time limit, a
   background rule) becomes a note.
@@ -130,7 +132,7 @@ Draw the 1–3 screens the others will be copied from (usually *Default*, the em
   or a link to the decision.
 - Finish the whole stage before reporting. Stop earlier only for a question that blocks the rest.
 
-## 6. Check and docs — the designer accepts
+## 6. QA and docs — the designer accepts
 
 1. Run `scripts/check-flow.js` on the section with `CONFIG` filled from the setup. It is read only. If it
    returns `next`, run it again with `from: next`.
