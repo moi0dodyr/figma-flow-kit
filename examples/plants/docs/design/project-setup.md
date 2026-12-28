@@ -3,11 +3,11 @@
 | | |
 | --- | --- |
 | **Product** | Приложение, которое помогает не забывать поливать домашние растения. Выдумано для пробы |
-| **Design file** | Untitled, `SF1uLdUyVqPEZaUQXiWcS5` |
+| **Design file** | Flow kit, `LTPUTmY7FfMgI1e2SZFWGS` |
 | **Library file** | Нет. Компоненты появятся в том же файле |
 | **Library reaches the design file by** | Публиковать нечего, дизайнер принимает компоненты на месте |
-| **Flow kit** | Page 3, раздел `52:17212` |
-| **Page naming** | Правила нет, всё на Page 3 |
+| **Flow kit** | Page 1, section *Flow kit* |
+| **Page naming** | Правила нет, всё на Page 1 |
 | **Screen sizes** | Десктоп 1440 × 900, рисуем первым. Мобильный 375 × 812 потом |
 | **Placeholder font** | Inter |
 | **Requirements** | `requirements-add-a-plant.md` |
