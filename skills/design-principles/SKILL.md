@@ -83,9 +83,19 @@ Show the result and finish as in mode 1, step 7.
 When the designer decides or rejects something, ask yourself: **will this be needed on the next flow?**
 
 - **No** → it stays in this flow's brief or progress file.
-- **Yes** → record the decision where the project keeps decisions (what, why, what it replaces), then add
-  **one line** here with a link to it. Tell the designer in one sentence what you wrote.
+- **Yes** → offer it as a ready line. After the designer's yes, record the decision where the project keeps
+  decisions (what, why, what it replaces), then add **one line** here with a link to it. Say in one sentence
+  what you wrote. When they asked for the rule themselves, that is the yes. Write what was agreed and nothing
+  more: an exception or a detail the designer didn't mention is a question, not a part of the rule.
 - **Not sure** → ask: "Is this for this screen only, or a rule from now on?"
+
+The designer won't always say "record this": a hook of this set reminds you to notice it. Do what was asked
+first, the offer goes at the end of the reply. One offer per rule: a "no" is final unless the designer brings
+it up again. Note the no in the brief or progress file, so a later session doesn't ask again.
+
+**Several at once** (after a flow is accepted): collect the designer's corrections from the conversation and
+from the flow's brief or progress file, drop those already in the file or declined, and show the rest as one
+numbered list, each with where it came from. Record the ones they pick. Nothing left → say nothing.
 
 Check first whether a rule on the subject exists. Change it rather than adding a second one. If the new
 rule makes finished screens wrong, say which, and ask whether to fix them or keep the rule for new

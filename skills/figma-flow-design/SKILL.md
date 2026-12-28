@@ -36,7 +36,8 @@ Only these four stops. Between them keep going: extra reviews cost the designer 
   the designer to run the plugin in it, and meanwhile do what doesn't need Figma. Pass `fileKey` on every
   `figma_execute`.
 - **Memory between sessions:** the brief or the progress file from the setup holds node ids, answers and
-  what's next. When continuing, read it and do only the next stage.
+  what's next. Add the designer's corrections and rejections as they come, in their own words: the rules are
+  collected from them at the end. When continuing, read it and do only the next stage.
 - **No scaffold yet?** Offer `figma-flow-scaffold` first. Its checklists are the requirements here.
 
 ## 1. Research
@@ -141,12 +142,14 @@ Draw the 1–3 screens the others will be copied from (usually *Default*, the em
    wrong value.
 4. Put long values into copies outside the section (long name, long email, big number), then delete the copies.
 5. Compare the result with the checklists and with the principles.
-6. Update the Figma map, the open questions and the progress file. A new rule goes through
-   `design-principles` → *Add a rule*, so the next flow gets it. A new page type gets a line in *Reference
+6. Update the Figma map, the open questions and the progress file. A new page type gets a line in *Reference
    screens*. Something new about how Figma behaves goes into the project gotchas.
 
 **Report:** the link to the section, how many screens, what goes beyond the requirements, what's open.
 Short and plain.
+
+**After the designer accepts the flow,** collect the rules nobody recorded: `design-principles` → *Add a
+rule* → *Several at once*. This is what the next flow learns from this one.
 
 ## Files
 

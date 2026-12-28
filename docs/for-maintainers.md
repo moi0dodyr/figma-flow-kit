@@ -16,6 +16,7 @@
 | `references/project-setup.md` | Настройка проекта, общая для трёх скиллов |
 | `skills/figma-flow-scaffold/scripts/build-flow.js` | Собирает wireframe |
 | `skills/figma-flow-design/scripts/check-flow.js` | Проверяет готовый флоу, ничего не меняет |
+| `hooks/principles-reminder.sh` | Напоминает Claude при каждом сообщении заметить новое правило. Сам ничего не записывает и сообщений не читает. Без `docs/design/principles.md` молчит. Держим его коротким: текст добавляется к каждому сообщению |
 | `scripts/serve.py` | Отдаёт скрипты плагину Figma, только на этом компьютере |
 | `examples/plants/` | Файлы, которые остались в проекте после пробы |
 

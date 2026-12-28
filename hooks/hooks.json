@@ -1,0 +1,12 @@
+{
+  "description": "Reminds Claude to offer a design rule when the designer decides or rejects something",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "/bin/sh", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/principles-reminder.sh"], "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}
