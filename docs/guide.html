@@ -137,25 +137,15 @@ Desktop Bridge</em>. Плагин — это мост: пока он запущ�
 </code></pre>
 <p>Запускается он так: <em>Plugins → Development → Figma Desktop Bridge</em>. Когда мост работает, в окне плагина
 написано <code>Local · ready</code>.</p>
-<h3 id="4-получи-доступ-к-набору-скиллов">4. Получи доступ к набору скиллов</h3>
-<p>Он лежит в закрытом репозитории на GitHub.</p>
-<ol>
-<li>Заведи аккаунт на <a href="https://github.com">github.com</a>, если его нет, и пришли Олегу свой username.</li>
-<li>Прими приглашение, оно придёт на почту.</li>
-<li>Поставь программу <a href="https://cli.github.com">GitHub CLI</a> и войди в аккаунт. Команда задаст несколько
-вопросов: выбирай <em>GitHub.com</em>, <em>HTTPS</em> и вход через браузер.</li>
-</ol>
-<p>⌨️ <strong>Терминал</strong></p>
-<pre><code class="language-bash">gh auth login
-</code></pre>
-<h3 id="5-установи-набор">5. Установи набор</h3>
-<p>Две команды, по очереди. Первая говорит Claude, где лежит набор, вторая его ставит.</p>
+<h3 id="4-установи-набор">4. Установи набор</h3>
+<p>Набор открыт для всех, аккаунт на GitHub не нужен. Две команды, по очереди: первая говорит Claude, где лежит
+набор, вторая его ставит.</p>
 <p>⌨️ <strong>Терминал</strong></p>
 <pre><code class="language-bash">claude plugin marketplace add moi0dodyr/figma-flow-kit
 </code></pre>
 <pre><code class="language-bash">claude plugin install figma-flow-kit@figma-flow-kit
 </code></pre>
-<h3 id="6-проверь">6. Проверь</h3>
+<h3 id="5-проверь">5. Проверь</h3>
 <ol>
 <li>Перезапусти Claude Code, открой новый чат и набери <code>/figma-flow-kit</code>. В подсказке должны появиться три
 скилла.</li>
@@ -413,15 +403,15 @@ Desktop Bridge</em>. Плагин — это мост: пока он запущ�
 </tr>
 <tr>
 <td>В терминале <code>command not found</code></td>
-<td>Нет программы, с которой начинается команда. <code>claude</code> — см. «Куда вводить команды», <code>gh</code> — поставь GitHub CLI. Потом открой новое окно терминала</td>
+<td>Нет программы, с которой начинается команда. <code>claude</code> — см. «Куда вводить команды», <code>npx</code> — поставь <a href="https://nodejs.org">Node.js</a>. Потом открой новое окно терминала</td>
 </tr>
 <tr>
 <td>Нет файла <code>manifest.json</code></td>
 <td>Перезапусти Claude Code: он создаёт плагин при запуске</td>
 </tr>
 <tr>
-<td>Набор не ставится: «not found», «authentication failed» или «permission denied»</td>
-<td>Проверь, что приглашение на GitHub принято, и войди заново: <code>gh auth login</code></td>
+<td>Набор не ставится</td>
+<td>Проверь адрес в команде: <code>moi0dodyr/figma-flow-kit</code>. Если Mac предлагает поставить <em>Command Line Tools</em>, согласись, дождись конца установки и повтори команду</td>
 </tr>
 <tr>
 <td>Скиллов нет в подсказке после <code>/</code></td>
