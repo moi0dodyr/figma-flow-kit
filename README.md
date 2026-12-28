@@ -168,11 +168,14 @@ Claude назвал твой файл — всё готово.
 
 *Flow kit* — это блоки и стрелки для wireframe. Плагин не умеет создавать их сам, только копировать.
 
-1. Скачай [Flow kit.fig](https://github.com/moi0dodyr/figma-flow-kit/blob/main/Flow%20kit.fig): открой ссылку
-   и нажми *Download raw file*.
-2. Загрузи его в Figma: на главной странице Figma нажми *Import* или просто перетащи файл в окно.
-3. Открой его, скопируй section *Flow kit* целиком и вставь в свой дизайн-файл на служебную page. Не меняй
-   и не удаляй её: каждый новый wireframe собирается из неё.
+1. Открой [файл Flow kit](https://www.figma.com/design/LTPUTmY7FfMgI1e2SZFWGS/Flow-kit) и войди в свой
+   аккаунт Figma.
+2. Выдели section *Flow kit* целиком и скопируй (`⌘C`).
+3. Вставь её (`⌘V`) в свой дизайн-файл на служебную page. Не меняй и не удаляй: каждый новый wireframe
+   собирается из неё.
+
+Рядом в том же файле лежит пример: готовый wireframe *Add a plant flow* и драфты layout. Их копировать не
+нужно.
 
 ### 3. Запусти Desktop Bridge
 
